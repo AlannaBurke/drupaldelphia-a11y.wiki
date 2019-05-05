@@ -20,3 +20,12 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **WCAG 2 vs 2.1**    
 **18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
 **508** Section 508 is the law requiring accessibility for various gov't & other websites    
+
+### Why Accessibility
+[Why Web Accessibility Is Important and How You Can Accomplish It](https://medium.com/fbdevclagos/why-web-accessibility-is-important-and-how-you-can-accomplish-it-4f59fda7859c)    
+There are three Modes of Disability:
+1. Permanent Disability: This is when you are completely disabled. Example: blind, deaf and so.
+1. Temporary Disability: This is simply a physical or mental disability which hinders your discharging of responsibilities for a short period of time.
+1. Conditional or Situation Disability: This is simply when you are not able to do things due to the situation you find yourself in. Example: slow internet connection.    
+A11y provides equal access and opportunity.
+
