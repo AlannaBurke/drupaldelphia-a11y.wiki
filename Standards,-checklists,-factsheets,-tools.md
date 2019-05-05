@@ -18,12 +18,14 @@
 | W3's list of tools| https://www.w3.org/WAI/ER/tools/|
 | Mozilla Accessibility Inspector | https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector  |
 | 508 Checker| http://www.508checker.com/|
-| Open source accessibility testing library |  https://www.axe-core.org/ |
-| Set of accessibility testing tools| http://pa11y.org/  |
+| aXe: Open source accessibility testing library |  https://www.axe-core.org/ |
+| pa11y: Set of accessibility testing tools| http://pa11y.org/  |
 | Web Accessibility Evaluation Tool  |  http://wave.webaim.org/ |
 | Chrome plugin - Siteimprove Accessibility Checker  |  https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc |
 | Koa11y Desktop A11y Evaluation Tool  | https://open-indy.github.io/Koa11y/  |
 | Accessibility visualization toolkit |  http://khan.github.io/tota11y/ |
+|SortSite|https://www.powermapper.com/products/sortsite/checks/accessibility-checks/|
+
 |**Colors & Vision**|   |
 | Color Blindness Simulator  | http://www.color-blindness.com/coblis-color-blindness-simulator |
 | Contrast Checker |  https://contrastchecker.com/ |
