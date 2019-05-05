@@ -61,3 +61,7 @@ users. Your field should be big enough so that most possible field values are vi
 ## Emoji
 ['Loudly Crying Face': Your cute emojis are spoiling social media for blind users](https://www.cbc.ca/radio/spark/381-the-bad-design-behind-hawaii-s-missile-scare-internet-freedom-in-iran-and-more-1.4491385/loudly-crying-face-your-cute-emojis-are-spoiling-social-media-for-blind-users-1.4491393)    
 
+## Navigation
+[I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/)
+[Designing Accessible Navigations](https://uxplanet.org/designing-accessible-navigations-3b1a151d3bd7)
+[Building Accessible Menu Systems](https://www.smashingmagazine.com/2017/11/building-accessible-menu-systems/)
