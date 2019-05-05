@@ -1,4 +1,4 @@
-## Accessibile Videos
+## Accessible Videos
 
 [How to make videos accessible to people with disabilities](https://civicdesign.org/how-to-make-videos-accessible-to-people-with-disabilities/)    
 * Captions
