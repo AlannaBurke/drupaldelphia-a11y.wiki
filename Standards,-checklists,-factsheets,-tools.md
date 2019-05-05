@@ -22,6 +22,9 @@
 | Web Accessibility Evaluation Tool  |  http://wave.webaim.org/ |
 | Koa11y Desktop A11y Evaluation Tool  | https://open-indy.github.io/Koa11y/  |
 | Chrome plugin - Siteimprove Accessibility Checker  |  https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc |
-| Chrome plugin - ChromeVox screen reader  |   |
+| Chrome plugin - ChromeVox screen reader  | https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn?hl=en  |
+|  Accessibility visualization toolkit |  http://khan.github.io/tota11y/ |
+|  Open source accessibility testing library |  https://www.axe-core.org/ |
+|   Set of accessibility testing tools|   |
 |   |   |
 |   |   |
