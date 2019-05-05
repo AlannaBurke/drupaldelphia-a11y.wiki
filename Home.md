@@ -1,4 +1,4 @@
-This wiki has been prepared for the accessibility workshop at Drupaldelphia 2019, on May 10 2019. 
+This wiki has been prepared for the accessibility workshop at Drupaldelphia 2019, on May 10 2019. It's a list of web accessibility resources that I hope will be fairly comprehensive!
 
 [drupaldelphia.org](https://drupaldelphia.org/)
 
