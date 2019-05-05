@@ -18,4 +18,5 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **ACT** - Accessibility Conformance Testing    
 **EARL** - Evaluation and Report Language    
 **WCAG 2 vs 2.1**    
-**18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets.
+**18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
+**508** Section 508 is the law requiring accessibility for various gov't & other websites    
