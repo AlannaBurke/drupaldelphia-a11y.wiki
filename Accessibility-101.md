@@ -1,0 +1,19 @@
+# What is accessibility?
+
+The ability for everyone, no matter their ability, to use to the fullest extent, your website, product, device, or service.
+
+
+# Accessibility Alphabet Soup
+**ARIA** - Accessible Rich Internet Applications Suite    
+**WCAG** - Web Content Accessibility Guidelines   
+**A11Y** - shortcut for accessibility (a + 11 letters + y)   
+**W3C** - World Wide Web Consortium   
+**ISO/IEC**    
+**WAI** - Web Accessibility Initiative    
+**AG WG**  - Accessibility Guidelines Working Group    
+**UAAG** - User Agent Accessibility Guidelines    
+**ATAG** -  Authoring Tool Accessibility Guidelines   
+**EOWG** - Education and Outreach Working Group    
+**ACT** - Accessibility Conformance Testing    
+**EARL** - Evaluation and Report Language    
+**WCAG 2 vs 2.1**
