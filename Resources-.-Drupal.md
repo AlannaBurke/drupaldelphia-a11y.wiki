@@ -1,4 +1,4 @@
-## Here are some Drupal-related accessibility links & resources. Also check out the Talks page for more!
+## Here are some Drupal-related accessibility links & resources. Also check out the [Talks](https://github.com/AlannaBurke/drupaldelphia-a11y/wiki/Resources--.--Talks) page for more!
 
 [Drupal - Accessibility](https://www.drupal.org/about/features/accessibility)    
 [Drupal 8 Accessibility Features](https://www.drupal.org/docs/8/accessibility/drupal-8-accessibility-features)    
