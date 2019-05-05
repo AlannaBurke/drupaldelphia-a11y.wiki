@@ -25,7 +25,6 @@
 | Koa11y Desktop A11y Evaluation Tool  | https://open-indy.github.io/Koa11y/  |
 | Accessibility visualization toolkit |  http://khan.github.io/tota11y/ |
 |SortSite|https://www.powermapper.com/products/sortsite/checks/accessibility-checks/|
-
 |**Colors & Vision**|   |
 | Color Blindness Simulator  | http://www.color-blindness.com/coblis-color-blindness-simulator |
 | Contrast Checker |  https://contrastchecker.com/ |
