@@ -43,7 +43,7 @@
     * The Federal Communications Commission (FCC): Broadcast television, faith organizations
     * State laws: Private colleges, public colleges, state government, municipalities, K-12 schools
 
-## Documents
+## Accessibile Documents
 
 [Why GOV.UK content should be published in HTML and not PDF](https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)    
 * Compared with HTML content, information published in a PDF is harder to find, use and maintain.
@@ -86,3 +86,8 @@
 * It’s important to format your content properly to give it a logical structure, for example by using styles to create headings rather than just making them bold and increasing the font size.
 * https://webaim.org/techniques/acrobat/converting - Converting documents to PDF
 * https://www.gov.uk/guidance/how-to-publish-on-gov-uk/accessible-pdfs#checking-before-publication - Check your pdf for accessibility.
+
+## Accessible Images
+
+[Writing Great Alt Text](https://www.slideshare.net/whitneyq/writing-great-alt-text-61826426)   
+
