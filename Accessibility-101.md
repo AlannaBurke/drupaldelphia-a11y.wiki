@@ -2,7 +2,6 @@
 
 The ability for everyone, no matter their ability, to use to the fullest extent, your website, product, device, or service.
 
-
 # Accessibility Alphabet Soup
 **ARIA** - Accessible Rich Internet Applications Suite    
 **WCAG** - Web Content Accessibility Guidelines   
@@ -23,7 +22,17 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
 **508** Section 508 is the law requiring accessibility for various gov't & other websites    
 
-### Why Accessibility
+## Who needs accessible websites?
+Everyone!
+Not just about disability - inclusive design thinks about everyone (think gender inclusivity, etc)
+think stress cases instead of “edge” cases - this is about humans! don’t develop for the average user, develop for everyone. 
+
+## Why is accessibility important?
+* Everyone deserves equal access to the internet - it’s our main source of information, communication, business, access to services    
+* It’s the law in many situations    
+* If your site/talk/etc isn’t accessible, you are saying that X people aren’t important    
+* “Am i represented on this site” - Inclusivity	    
+
 [Why Web Accessibility Is Important and How You Can Accomplish It](https://medium.com/fbdevclagos/why-web-accessibility-is-important-and-how-you-can-accomplish-it-4f59fda7859c)    
 There are three Modes of Disability:
 1. Permanent Disability: This is when you are completely disabled. Example: blind, deaf and so.
