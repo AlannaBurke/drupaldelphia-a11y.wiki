@@ -65,3 +65,7 @@ users. Your field should be big enough so that most possible field values are vi
 [I Used The Web For A Day With Just A Keyboard](https://www.smashingmagazine.com/2018/07/web-with-just-a-keyboard/)    
 [Designing Accessible Navigations](https://uxplanet.org/designing-accessible-navigations-3b1a151d3bd7)    
 [Building Accessible Menu Systems](https://www.smashingmagazine.com/2017/11/building-accessible-menu-systems/)    
+
+## Testing
+[Automated Testing is NOT Enough for Web Accessibility ADA Compliance](https://medium.com/@juliana.hoffmann/automated-testing-is-not-enough-for-web-accessibility-ada-compliance-2d9a49c07c52)    
+[Using Pa11y CI and Drone as accessibility testing gatekeepers](https://hackernoon.com/using-pa11y-ci-and-drone-as-accessibility-testing-gatekeepers-a8b5a3415227)    
