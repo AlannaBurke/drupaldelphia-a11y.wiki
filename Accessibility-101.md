@@ -9,7 +9,10 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **A11Y** - shortcut for accessibility (a + 11 letters + y)  
 **AIM** - Accessibility in Mind    
 **W3C** - World Wide Web Consortium   
-**ISO/IEC**    
+**ISO** - International Organization for Standardization   
+**IEC** - International Electrotechnical Commission   
+**ITC** -  Information and Communication Technology     
+**JTC** - Joint Technical Committee   
 **WAI** - Web Accessibility Initiative    
 **AG WG**  - Accessibility Guidelines Working Group    
 **UAAG** - User Agent Accessibility Guidelines    
@@ -17,7 +20,6 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **EOWG** - Education and Outreach Working Group    
 **ACT** - Accessibility Conformance Testing    
 **EARL** - Evaluation and Report Language    
-**WCAG 2 vs 2.1**    
 **18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
 **508** Section 508 is the law requiring accessibility for various gov't & other websites    
 
