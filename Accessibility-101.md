@@ -6,7 +6,8 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 # Accessibility Alphabet Soup
 **ARIA** - Accessible Rich Internet Applications Suite    
 **WCAG** - Web Content Accessibility Guidelines   
-**A11Y** - shortcut for accessibility (a + 11 letters + y)   
+**A11Y** - shortcut for accessibility (a + 11 letters + y)  
+**AIM** - Accessibility in Mind    
 **W3C** - World Wide Web Consortium   
 **ISO/IEC**    
 **WAI** - Web Accessibility Initiative    
@@ -16,4 +17,5 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **EOWG** - Education and Outreach Working Group    
 **ACT** - Accessibility Conformance Testing    
 **EARL** - Evaluation and Report Language    
-**WCAG 2 vs 2.1**
+**WCAG 2 vs 2.1**    
+**18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets.
