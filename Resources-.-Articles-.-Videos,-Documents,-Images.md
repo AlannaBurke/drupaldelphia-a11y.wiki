@@ -43,7 +43,7 @@
     * The Federal Communications Commission (FCC): Broadcast television, faith organizations
     * State laws: Private colleges, public colleges, state government, municipalities, K-12 schools
 
-## Accessibile Documents
+## Accessible Documents
 
 [Why GOV.UK content should be published in HTML and not PDF](https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)    
 * Compared with HTML content, information published in a PDF is harder to find, use and maintain.
