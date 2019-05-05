@@ -29,3 +29,4 @@ There are three Modes of Disability:
 1. Conditional or Situation Disability: This is simply when you are not able to do things due to the situation you find yourself in. Example: slow internet connection.    
 A11y provides equal access and opportunity.
 
+[Social Factors in Developing a Web Accessibility Business Case for Your Organization](https://www.w3.org/WAI/bcase/soc)
