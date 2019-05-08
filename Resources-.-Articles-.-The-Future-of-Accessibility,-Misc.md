@@ -54,3 +54,5 @@
     1. Gone are the days where the service would translate on a word-by-word basis. Now, thanks to GNMT, translations are globally operated. Sentences per sentences, ideas per ideas. 
    1. The more AI is exposed to a language, the more it learns about it, and the more accurate translations become.
 
+[System Usability Scale](https://www.sciencedirect.com/topics/computer-science/system-usability-scale)    
+[This Open Source Software Could Make Museum Websites More Accessible](https://www.artsy.net/article/artsy-editorial-open-source-software-museum-websites-accessible)
