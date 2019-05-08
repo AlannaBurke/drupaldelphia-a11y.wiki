@@ -4,3 +4,7 @@
 [Inclusive Design Patterns](https://www.smashingmagazine.com/2016/10/inclusive-design-patterns/) - Heydon Pickering    
 [A Web for Everyone](https://rosenfeldmedia.com/books/a-web-for-everyone/) - By Sarah Horton & Whitney Quesenbery    
 [Inclusive Components: The Book](http://book.inclusive-components.design/) - Heydon Pickering    
+
+Not a book, but a very cool resource:    
+[Alphabet of Accessibility Deck](https://www.thegamecrafter.com/games/alphabet-of-accessibility-deck)
+
