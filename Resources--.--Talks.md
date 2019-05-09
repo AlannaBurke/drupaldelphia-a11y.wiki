@@ -1,5 +1,8 @@
+[TED Talks on Designing for Disability](https://www.ted.com/playlists/372/designing_for_disability)    
+
 | Event  | Title  | Speaker(s) | Slides/Video  |
 |---|---|---|---|
+|DrupalCon Seattle 2019| JavaScript and Civil Rights| Marcy Sutton| https://www.youtube.com/watch?v=QQKfpI1x9ts|
 | DrupalCon Seattle 2019  | Beyond the Screen Reader - Humanizing Accessibility|Alanna Burke| https://events.drupal.org/seattle2019/sessions/beyond-screen-reader-humanizing-accessibility|
 |DrupalCon Seattle 2019|Building for diversity and inclusion: a public housing agency experience|Kerry Coughlin & Holly Henke, Seattle Housing Authority|https://events.drupal.org/seattle2019/sessions/building-diversity-and-inclusion-public-housing-agency-experience|
 |DrupalCon Seattle 2019|Which Accessibility Tools are Right for You?|Aimee Hannaford (Degnan)|https://events.drupal.org/seattle2019/sessions/which-accessibility-tools-are-right-you|
