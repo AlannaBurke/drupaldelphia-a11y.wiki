@@ -11,11 +11,17 @@
 |  List of Accessibility Courses |https://github.com/mgifford/a11y-courses   |
 |  Inclusive Components | https://inclusive-components.design/  |
 |  Accessibility Factsheets | http://www.accessibilityoz.com/factsheets/  |
+| User Interface Accessibility Checklist|https://developer.blackbaud.com/skyux/learn/accessibility/design/checklist|
+|UK Government’s Dos and Don’ts posters|https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/|
+|Material Design System - Accessibility|https://material.io/design/usability/accessibility.html|
 
 ## Tools
 | General Accessibility  |   |
 |---|---|
+|Giant list of all things a11y-relate|http://d.umn.edu/itss/training/online/webdesign/accessibility.html|
 | W3's list of tools| https://www.w3.org/WAI/ER/tools/|
+|Accessibility Testing Tools Comparison Matrix|https://openedx.atlassian.net/wiki/spaces/A11Y/pages/37224948/Accessibility+Testing+Tools+Comparison+Matrix|
+|Accessibility tool audit|https://alphagov.github.io/accessibility-tool-audit/|
 | Mozilla Accessibility Inspector | https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector  |
 | 508 Checker| http://www.508checker.com/|
 | aXe: Open source accessibility testing library |  https://www.axe-core.org/ |
@@ -43,8 +49,15 @@
 | Stark - accessibility plugin for Adobe XD & Sketch   |  https://getstark.co/ |
 | CKEditor 4 Accessibility Checker| https://ckeditor.com/ckeditor-4/accessibility-checker/|
 
+## Personas
+|   |   |
+|---|---|
+| An Alphabet of Accessibility Issues ] | https://the-pastry-box-project.net/anne-gibson/2014-july-31  |
+|Designing with People|http://designingwithpeople.rca.ac.uk/people|
+
+
 ## Misc instructions and helpful information
 |   |   |
 |---|---|
 | Acrobat Pro includes an accessibility checker | https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html|
-|   |   |
+| Popular Mistakes in Universal Design  | https://www.sitepoint.com/popular-mistakes-in-universal-web-design/  |
