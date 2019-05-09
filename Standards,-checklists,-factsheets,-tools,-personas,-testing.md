@@ -56,8 +56,12 @@
 |Designing with People|http://designingwithpeople.rca.ac.uk/people|
 
 
-## Misc instructions and helpful information
+## Misc instructions and helpful information, testing
 |   |   |
 |---|---|
 | Acrobat Pro includes an accessibility checker | https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html|
 | Popular Mistakes in Universal Design  | https://www.sitepoint.com/popular-mistakes-in-universal-web-design/  |
+|**Testing**|   |
+|Automated Testing is NOT Enough for Web Accessibility ADA Compliance|https://medium.com/@juliana.hoffmann/automated-testing-is-not-enough-for-web-accessibility-ada-compliance-2d9a49c07c52|
+|Using Pa11y CI and Drone as accessibility testing gatekeepers|https://hackernoon.com/using-pa11y-ci-and-drone-as-accessibility-testing-gatekeepers-a8b5a3415227|
+
