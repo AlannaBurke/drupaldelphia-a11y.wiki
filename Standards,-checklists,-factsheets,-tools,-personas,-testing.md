@@ -2,6 +2,7 @@
 |   |   |
 |---|---|
 |W3C on Accessibility   | https://www.w3.org/standards/webdesign/accessibility|
+|The A11Y Project|https://a11yproject.com/resources|
 |Web Accessibility Checklist   | https://a11yproject.com/checklist  |
 | WAI-ARIA Overview  | https://www.w3.org/WAI/standards-guidelines/aria/|
 |Nutrition Cards for Accessible Components  | https://davatron5000.github.io/a11y-nutrition-cards  |
