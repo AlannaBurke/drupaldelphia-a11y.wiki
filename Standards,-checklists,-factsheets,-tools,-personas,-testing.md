@@ -35,6 +35,7 @@
 | SortSite|https://www.powermapper.com/products/sortsite/checks/accessibility-checks/|
 | Microsoft Accessibility Insights|https://accessibilityinsights.io/|
 |**Colors & Vision**|   |
+| A11y Rocks Color Palette|http://a11yrocks.com/colorPalette/|
 | Color Blindness Simulator  | http://www.color-blindness.com/coblis-color-blindness-simulator |
 | Contrast Checker |  https://contrastchecker.com/ |
 | Contrast Checker |  http://colorsafe.co/|
