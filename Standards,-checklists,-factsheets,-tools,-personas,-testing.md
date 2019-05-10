@@ -21,6 +21,7 @@
 |---|---|
 |Giant list of all things a11y-relate|http://d.umn.edu/itss/training/online/webdesign/accessibility.html|
 | W3's list of tools| https://www.w3.org/WAI/ER/tools/|
+|American Federation for the Blind Accessibility Resources|https://www.afb.org/about-afb/what-we-do/afb-consulting/afb-accessibility-resources|
 |Accessibility Testing Tools Comparison Matrix|https://openedx.atlassian.net/wiki/spaces/A11Y/pages/37224948/Accessibility+Testing+Tools+Comparison+Matrix|
 |Accessibility tool audit|https://alphagov.github.io/accessibility-tool-audit/|
 | Mozilla Accessibility Inspector | https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector  |
@@ -61,6 +62,7 @@
 |   |   |
 |---|---|
 |**Testing**|   |
+|American Federation of the Blind - Consulting for Testing|https://www.afb.org/about-afb/what-we-do/afb-consulting/evaluation-methods| 
 |Automated Testing is NOT Enough for Web Accessibility ADA Compliance|https://medium.com/@juliana.hoffmann/automated-testing-is-not-enough-for-web-accessibility-ada-compliance-2d9a49c07c52|
 |Using Pa11y CI and Drone as accessibility testing gatekeepers|https://hackernoon.com/using-pa11y-ci-and-drone-as-accessibility-testing-gatekeepers-a8b5a3415227|
 |**Misc**|   |
@@ -68,3 +70,4 @@
 | Popular Mistakes in Universal Design  | https://www.sitepoint.com/popular-mistakes-in-universal-web-design/  |
 |System Usability Scale|https://www.sciencedirect.com/topics/computer-science/system-usability-scale|   
 |This Open Source Software Could Make Museum Websites More Accessible|https://www.artsy.net/article/artsy-editorial-open-source-software-museum-websites-accessible|
+|Make sure your language & writing is accessible - Hemingway Editor|http://www.hemingwayapp.com|
