@@ -74,3 +74,10 @@
 | System Usability Scale|https://www.sciencedirect.com/topics/computer-science/system-usability-scale|   
 | This Open Source Software Could Make Museum Websites More Accessible|https://www.artsy.net/article/artsy-editorial-open-source-software-museum-websites-accessible|
 | Make sure your language & writing is accessible - Hemingway Editor|http://www.hemingwayapp.com|
+|**Accessibility Statements**||
+|Developing an Accessibility Statement|https://www.w3.org/WAI/planning/statements/|
+|Generate an Accessibility Statement|https://www.w3.org/WAI/planning/statements/generator/#create|
+|Accessibility Statement Generator|https://www.accessibilitystatementgenerator.com/|
+|How to write an accessibility statement|https://www.nomensa.com/blog/2009/writing-an-accessibility-statement|
+|Accessibility Statement Template|http://nda.ie/Resources/Accessibility-toolkit/Accessibility-Statement-Template/|
+|International Web Accessibility Laws and Policies|https://dynomapper.com/blog/27-accessibility-testing/532-international-web-accessibility-laws-and-policies|
