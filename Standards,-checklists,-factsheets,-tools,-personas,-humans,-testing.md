@@ -54,11 +54,12 @@
 | Stark - accessibility plugin for Adobe XD & Sketch   |  https://getstark.co/ |
 | CKEditor 4 Accessibility Checker| https://ckeditor.com/ckeditor-4/accessibility-checker/|
 
-## Personas
+## Personas & Humans
 |   |   |
 |---|---|
 | An Alphabet of Accessibility Issues| https://the-pastry-box-project.net/anne-gibson/2014-july-31  |
 | Designing with People|http://designingwithpeople.rca.ac.uk/people|
+| Trans-Inclusive Design|https://alistapart.com/article/trans-inclusive-design/|
 
 
 ## Misc instructions and helpful information, testing
