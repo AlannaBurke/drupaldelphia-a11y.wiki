@@ -6,7 +6,7 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **A11Y** - shortcut for accessibility (a + 11 letters + y)  
 **ACT** - Accessibility Conformance Testing    
 **AG WG**  - Accessibility Guidelines Working Group    
-**AIM** - Accessibility in Mind    
+**AIM** - Accessibility in Mind (Generally seen as WebAIM)   
 **ARIA** - Accessible Rich Internet Applications Suite  
 **ATAG** -  Authoring Tool Accessibility Guidelines   
 **EARL** - Evaluation and Report Language     
@@ -17,6 +17,7 @@ The ability for everyone, no matter their ability, to use to the fullest extent,
 **JTC** - Joint Technical Committee    
 **UAAG** - User Agent Accessibility Guidelines    
 **WAI** - Web Accessibility Initiative    
+**WAVE** - Web Accessibility Evaluation Tool    
 **WCAG** - Web Content Accessibility Guidelines   
 **W3C** - World Wide Web Consortium   
 **18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
