@@ -3,24 +3,24 @@
 The ability for everyone, no matter their ability, to use to the fullest extent, your website, product, device, or service.
 
 # Accessibility Alphabet Soup
-**ARIA** - Accessible Rich Internet Applications Suite    
-**WCAG** - Web Content Accessibility Guidelines   
 **A11Y** - shortcut for accessibility (a + 11 letters + y)  
-**AIM** - Accessibility in Mind    
-**W3C** - World Wide Web Consortium   
-**ISO** - International Organization for Standardization   
-**IEC** - International Electrotechnical Commission   
-**ITC** -  Information and Communication Technology     
-**JTC** - Joint Technical Committee   
-**WAI** - Web Accessibility Initiative    
-**AG WG**  - Accessibility Guidelines Working Group    
-**UAAG** - User Agent Accessibility Guidelines    
-**ATAG** -  Authoring Tool Accessibility Guidelines   
-**EOWG** - Education and Outreach Working Group    
 **ACT** - Accessibility Conformance Testing    
-**EARL** - Evaluation and Report Language    
+**AG WG**  - Accessibility Guidelines Working Group    
+**AIM** - Accessibility in Mind    
+**ARIA** - Accessible Rich Internet Applications Suite  
+**ATAG** -  Authoring Tool Accessibility Guidelines   
+**EARL** - Evaluation and Report Language     
+**EOWG** - Education and Outreach Working Group   
+**IEC** - International Electrotechnical Commission   
+**ISO** - International Organization for Standardization   
+**ITC** -  Information and Communication Technology     
+**JTC** - Joint Technical Committee    
+**UAAG** - User Agent Accessibility Guidelines    
+**WAI** - Web Accessibility Initiative    
+**WCAG** - Web Content Accessibility Guidelines   
+**W3C** - World Wide Web Consortium   
 **18F** - 18F is a gov't digital services agency, its office is on 18th and F Streets    
-**508** Section 508 is the law requiring accessibility for various gov't & other websites    
+**508** - Section 508 is the law requiring accessibility for various gov't & other websites    
 
 ## Who needs accessible websites?
 Everyone!
